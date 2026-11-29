@@ -1,9 +1,10 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-11-21",
+  "last_updated": "2026-11-29",
   "recent_reports": [
     "reports/2026-11-20.md",
-    "reports/2026-11-21.md"
+    "reports/2026-11-21.md",
+    "reports/2026-11-29.md"
   ],
   "papers": [
     {
@@ -167,6 +168,60 @@
       "read_version": "v1",
       "covered_date": "2026-11-21",
       "key_findings": "提出经真实转码管线的包装攻击REAP并证明冷启依赖封面/标题易被虚抬32.0个排序百分位；提出Evidence-First Ranking（EFR）以本体证据主干加有界支持门控包装残差并按分位合并冷热排序，MicroLens-100K上削减81%攻击增益且冷启Recall@100从0.1133升至0.170。"
+    },
+    {
+      "title": "LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation",
+      "id_or_url": "arXiv:2611.32590",
+      "url": "https://arxiv.org/abs/2611.32590",
+      "published_date": "2026-11-24",
+      "read_version": "v1",
+      "covered_date": "2026-11-29",
+      "key_findings": "阿里国际（Lazada）提出统一多场景召回与排序Transformer框架LazUnirec，通过统一序列Tokenization、LoRA调制注意力、任务自适应稀疏MoE、历史梯度稳定性加权与精排向召回Listwise蒸馏缓解46%–48%梯度负相关冲突，配合KV Cache复用/算子融合/低精度推理部署；HR@100达0.3620（多场景+2.5%–8.2%）、排序AUC/GAUC +0.2%–0.7%、线上10%流量A/B报告GMV +3%至+4.01%（不能等同平台广告收入）。"
+    },
+    {
+      "title": "Speculative Decoding for Semantic-ID-Based Generative Recommendations",
+      "id_or_url": "arXiv:2611.32855",
+      "url": "https://arxiv.org/abs/2611.32855",
+      "published_date": "2026-11-24",
+      "read_version": "v1",
+      "covered_date": "2026-11-29",
+      "key_findings": "Etsy提出SIDECAR投机解码框架，用单次Tree-Attention评估近似草稿并结合目录Trie为未展开前缀算概率上界，可形式化认证精确Top-K或通过Branch-and-Bound在最多L次调用内完成，在固定预算下给出显式(1+δ)误差界并支持达标早停；Amazon Beauty（4层模型）上以更少调用/显存恢复精确Top-K，尚未见千万级目录或GPU线上延迟压测。"
+    },
+    {
+      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
+      "id_or_url": "arXiv:2611.29613",
+      "url": "https://arxiv.org/abs/2611.29613",
+      "published_date": "2026-11-22",
+      "read_version": "v1",
+      "covered_date": "2026-11-29",
+      "key_findings": "Pinterest提出Weight Coding，以LLM Agent结合无反传缓存前向引擎直接编辑模型权重，覆盖至1.37B MMoE精排与106M生成式召回PinRec（Recall@1 +2.31/+2.64 pp）；147M双塔召回约1/4 GPU小时获Recall@10最高+15.0 pp；零在线基建改动A/B报告编辑源saves per user +8.4%至+10.7%（互动指标不能等同平台广告收入）。"
+    },
+    {
+      "title": "MELODI: Similarity–Identity Decoupling for Lightweight Ranking",
+      "id_or_url": "arXiv:2611.31940",
+      "url": "https://arxiv.org/abs/2611.31940",
+      "published_date": "2026-11-24",
+      "read_version": "v1",
+      "covered_date": "2026-11-29",
+      "key_findings": "Amazon（WSDM '27录用）提出Similarity–Identity解耦轻量化排序框架MELODI，证明历史线性条件使pool-then-similarity与similarity-then-pool等价，采用目标条件多头池化+单层无残差DCN-v2线性交叉层实现跨候选请求级历史复用并独立建模Identity分支；公开集与两工业离线数据集上持平或优于DIN等基线且千级候选延迟显著更低。"
+    },
+    {
+      "title": "Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding",
+      "id_or_url": "arXiv:2611.34068",
+      "url": "https://arxiv.org/abs/2611.34068",
+      "published_date": "2026-11-25",
+      "read_version": "v1",
+      "covered_date": "2026-11-29",
+      "key_findings": "在216组eBay与216组AuctionNet模拟pay-your-bid场景评测6款4B–14B开源推理模型读取Bid Landscape出价（代码与决策日志已开源）；发现算术很少出错但模型常推导出最优价却最终改选最高出价，紧token预算与未闭合读取严重降效；加装轻量思维链一致性审计覆写器可将eBay价值回收率提升至84%–100%（出价方模拟收益不能等同平台广告收入）。"
+    },
+    {
+      "title": "From Head to Tail: LLM-Augmented Sequential Recommendation and Trade-off Optimization",
+      "id_or_url": "arXiv:2611.31052",
+      "url": "https://arxiv.org/abs/2611.31052",
+      "published_date": "2026-11-23",
+      "read_version": "v1",
+      "covered_date": "2026-11-29",
+      "key_findings": "Comcast与CMU（GRAIL 2026 @ CIKM 2026 Workshop录用）将按频次分桶的LLM长尾合成交互增强建模为整体NDCG@20退化约束下的权衡优化问题，在SASRec上使工业数据集PRD极端/常规长尾NDCG@20提升>100%与>60%（ML-32M +40%/+25%）并扩大覆盖率，尚未见GR骨干或线上广告验证。"
     }
   ]
 }
