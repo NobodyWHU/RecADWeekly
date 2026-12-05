@@ -1,10 +1,11 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-04",
   "recent_reports": [
     "reports/2026-11-20.md",
     "reports/2026-11-21.md",
-    "reports/2026-11-29.md"
+    "reports/2026-11-29.md",
+    "reports/2026-12-04.md"
   ],
   "papers": [
     {
@@ -222,6 +223,69 @@
       "read_version": "v1",
       "covered_date": "2026-11-29",
       "key_findings": "Comcast与CMU（GRAIL 2026 @ CIKM 2026 Workshop录用）将按频次分桶的LLM长尾合成交互增强建模为整体NDCG@20退化约束下的权衡优化问题，在SASRec上使工业数据集PRD极端/常规长尾NDCG@20提升>100%与>60%（ML-32M +40%/+25%）并扩大覆盖率，尚未见GR骨干或线上广告验证。"
+    },
+    {
+      "title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation",
+      "id_or_url": "arXiv:2611.41409",
+      "url": "https://arxiv.org/abs/2611.41409",
+      "published_date": "2026-11-30",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "HKUST与携程提出单步多意图并行解码器Mix-MTP（K个意图槽位+LogSumExp池化+训练期双向语言接地），消除自回归Beam剪枝与位置边际破耦合幽灵码问题；Amazon三域NDCG@10较RPG+25.0%–29.9%，Qwen3-0.6B下较MiniOneRec-SFT-AR+89.2%–127.9%、p95降4.7x–11.9x、长尾文本对齐+37.5%–71.8%，4B在SimHash ID下对百万目录排序p95达24.0ms；未见开源代码与线上广告验证。"
+    },
+    {
+      "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+      "id_or_url": "arXiv:2612.01572",
+      "url": "https://arxiv.org/abs/2612.01572",
+      "published_date": "2026-12-01",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "KDD 2027录用（已开源github.com/Jinfeng-Xu/SCOPE），提出部署层稳定受控演化方法SCOPE，以教师排序对齐效用与支持度预算选择性迁移SID编码，避免动态目录更新导致旧/高频品code churn扰动历史序列；持续Amazon基准上H@10/N@10超越全量迁移，支持度加权换码率最高降82.7%、测试序列位置扰动降57.2%。"
+    },
+    {
+      "title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+      "id_or_url": "arXiv:2612.01219",
+      "url": "https://arxiv.org/abs/2612.01219",
+      "published_date": "2026-12-02",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "华东师大与蚂蚁集团（KDD 2027录用，已开源github.com/MTandHJ/SDQ）提出SDQ，将残差量化过程建模为离散时间步图扩散并以Dirichlet能量约束层级共性保持，无需复杂辅助损失即可稳定码本训练与粗到细结构先验；在Amazon Beauty/Toys/Sports 5-core提升码本利用率与下游Recall/NDCG，未见千万级广告验证。"
+    },
+    {
+      "title": "Hierarchical Conditional Transition Memory for Generative Recommendation",
+      "id_or_url": "arXiv:2612.03251",
+      "url": "https://arxiv.org/abs/2612.03251",
+      "published_date": "2026-12-02",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "中科大/北邮/山大提出HCTM（匿名仓库anonymous.4open.science/r/HCTM-C3B5/），将SID生成解耦为编码端Item-Internal Token Memory与解码端Prefix-Conditioned Transition Memory检索加条件残差门控融合，缓解稠密Transformer混合结构转移与动态偏好导致的收敛慢问题，3个公开基准提升HR/NDCG并加速收敛。"
+    },
+    {
+      "title": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+      "id_or_url": "arXiv:2612.02056",
+      "url": "https://arxiv.org/abs/2612.02056",
+      "published_date": "2026-12-01",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "AAAI 2027录用工作，提出GloP将比较感知的Listwise训练（按查询分组施加RankNet全局偏好损失）与纯Pointwise并行推理部署解耦；在BEIR/BRIGHT/TREC-DL文本重排基准上以Pointwise推理延迟超越传统Pointwise、Listwise与CoT基线，未见开源代码及电商CTR校准验证。"
+    },
+    {
+      "title": "Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation",
+      "id_or_url": "arXiv:2612.03208",
+      "url": "https://arxiv.org/abs/2612.03208",
+      "published_date": "2026-12-02",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "WSDM 2027 Findings录用（已开源github.com/HyeYoung1218/IntReg），针对LLM-as-Extractor嵌入在协同训练中退化及稀疏长尾意图缺失问题，用领域意图池与冻结意图混合语义分布实施序列自适应正则；Amazon Beauty/Toys/Sports与Yelp 2018跨GRU4Rec/BERT4Rec/SASRec实现整体NDCG@10最高+14.5%、长尾Hit@10最高+22.4%。"
+    },
+    {
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "id_or_url": "arXiv:2611.41084",
+      "url": "https://arxiv.org/abs/2611.41084",
+      "published_date": "2026-11-30",
+      "read_version": "v1",
+      "covered_date": "2026-12-04",
+      "key_findings": "提出Jev-GR，以Qwen骨干结合OpenJev初始化低秩适配器与深度特异投影，在共享SID前缀处区分不同用户历史子树，并在SFT中仅对分支位置平均损失；在Amazon Industrial & Scientific与Tools & Home Improvement 5-core优于TIGER与SASRec的Recall@20/NDCG@20，未见独立开源与推理延迟压测。"
     }
   ]
 }
