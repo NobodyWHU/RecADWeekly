@@ -1,11 +1,12 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
   "recent_reports": [
     "reports/2026-11-20.md",
     "reports/2026-11-21.md",
     "reports/2026-11-29.md",
-    "reports/2026-12-04.md"
+    "reports/2026-12-04.md",
+    "reports/2026-12-07.md"
   ],
   "papers": [
     {
@@ -286,6 +287,69 @@
       "read_version": "v1",
       "covered_date": "2026-12-04",
       "key_findings": "提出Jev-GR，以Qwen骨干结合OpenJev初始化低秩适配器与深度特异投影，在共享SID前缀处区分不同用户历史子树，并在SFT中仅对分支位置平均损失；在Amazon Industrial & Scientific与Tools & Home Improvement 5-core优于TIGER与SASRec的Recall@20/NDCG@20，未见独立开源与推理延迟压测。"
+    },
+    {
+      "title": "Scenario- and Value-Aware Model Scaling for Ad Ranking on Heterogeneous Traffic",
+      "id_or_url": "arXiv:2612.00834",
+      "url": "https://arxiv.org/abs/2612.00834",
+      "published_date": "2026-12-01",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "腾讯广告提出Moira框架，针对Top 20%请求贡献80%+收入的异构广告流量，以MoMixer（场景感知门控、前缀token与稀疏token混合）防稀疏场景稀释，并以商业价值分级在线路由共享Embedding下的Full/Lite双分支；100M稠密参数离线AUC +0.26%至+0.67%，12天线上A/B参数扩至16.7x而服务资源仅+11.7%，GMV +1.96%（高价值流量+2.64%，GMV不等同平台广告收入）。"
+    },
+    {
+      "title": "Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation",
+      "id_or_url": "arXiv:2612.04447",
+      "url": "https://arxiv.org/abs/2612.04447",
+      "published_date": "2026-12-02",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "Shopee提出工业级商业可控自回归重排框架，在架构中显式融入CTR/CVR与商业控制分，并通过Off-Diagonal Transformer（ODT）消除候选侧KV投影与自环注意力，配合掩码驱动静态图与轮次不变缓存将L40S平均延迟压至6.76ms（<7.5ms）；离线CTR/CVR GAUC分别+0.53/+0.79 pp，全量部署6个地区PDP及印尼Daily Discover实现Order +2.58%–+4.66%、GMV +2.38%–+5.80%（GMV/订单不等同平台广告收入）。"
+    },
+    {
+      "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
+      "id_or_url": "arXiv:2612.04884",
+      "url": "https://arxiv.org/abs/2612.04884",
+      "published_date": "2026-12-03",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "WSDM 2027录用，提出仅6.1M参数的轻量纠错插件RECAP，使文本与视觉SID生成过程在推理期相互批判并定位首个分歧前缀，必要时撤销错误前缀在合法子树内修复或主动弃权；在Amazon 2018三数据集跨MQL4GRec/MACRec/SynGR实现NDCG@10相对最高+4.4%–+5.7%并保留>98.9%原生Top-10命中，尚无千万级SKU压测与开源仓库。"
+    },
+    {
+      "title": "Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders",
+      "id_or_url": "arXiv:2612.04678",
+      "url": "https://arxiv.org/abs/2612.04678",
+      "published_date": "2026-12-02",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "Meta等（WSDM 2027录用）针对线上关键精排因高风险/高成本需冻结的场景，提出Directed Upstream Learning（DUL），以下游监督引导上游辅助模型通过轻量加性接口演进，并用Semantic Anchor与Geometric Anchor防止过拟合与表征几何漂移；在13数据集x4冻结精排（52组设置）中52/52胜过仅冻结基线、45/52胜过直接微调。"
+    },
+    {
+      "title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+      "id_or_url": "arXiv:2611.40349",
+      "url": "https://arxiv.org/abs/2611.40349",
+      "published_date": "2026-11-30",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "指出展平SID序列将交互时序与残差量化层级两种位置变化混于一维，提出零新增可学习参数的SimPos以分离交互级与残差级相对注意力偏置替代原骨干位置编码；在4个真实数据集跨多种骨干与分词器一致胜过RoPE/ALiBi/T5偏置，Recall@5相对最高+24.88%（论文提及GitHub链接检索时暂返回404）。"
+    },
+    {
+      "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+      "id_or_url": "arXiv:2612.01761",
+      "url": "https://arxiv.org/abs/2612.01761",
+      "published_date": "2026-12-01",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "华东师大与上海创新研究院提出KG引导的层次化SID框架BASIS，用Hard SID将离散码转化为item-to-code图边并冻结码向量作为稳定锚点，同时以独立可微SoftSID残差分支适配推荐监督；在MIND-F、Alibaba-iFashion-small与KGRec-Sound上稳定增强KG推荐骨干，在图谱最稀疏的MIND-F提升尤其明显。"
+    },
+    {
+      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
+      "id_or_url": "arXiv:2612.03849",
+      "url": "https://arxiv.org/abs/2612.03849",
+      "published_date": "2026-12-02",
+      "read_version": "v1",
+      "covered_date": "2026-12-07",
+      "key_findings": "山大与快手等（WSDM 2027录用，已开源github.com/hongxicui111-eng/RESELL）提出RESELL，以Teacher LLM推理惊喜意图、RL训练Student LLM召回并用RL对齐轻量序列模型（如SASRec），线上完全移除LLM推理开销；在4个真实数据集上同步提升惊喜度与整体精度，尚未验证于广告eCPM约束。"
     }
   ]
 }
