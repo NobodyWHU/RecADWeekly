@@ -1,12 +1,13 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-11",
   "recent_reports": [
     "reports/2026-11-20.md",
     "reports/2026-11-21.md",
     "reports/2026-11-29.md",
     "reports/2026-12-04.md",
-    "reports/2026-12-07.md"
+    "reports/2026-12-07.md",
+    "reports/2026-12-11.md"
   ],
   "papers": [
     {
@@ -350,6 +351,69 @@
       "read_version": "v1",
       "covered_date": "2026-12-07",
       "key_findings": "山大与快手等（WSDM 2027录用，已开源github.com/hongxicui111-eng/RESELL）提出RESELL，以Teacher LLM推理惊喜意图、RL训练Student LLM召回并用RL对齐轻量序列模型（如SASRec），线上完全移除LLM推理开销；在4个真实数据集上同步提升惊喜度与整体精度，尚未验证于广告eCPM约束。"
+    },
+    {
+      "title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
+      "id_or_url": "arXiv:2612.12974",
+      "url": "https://arxiv.org/abs/2612.12974",
+      "published_date": "2026-12-08",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "京东集团（WSDM 2027录用）提出搜广一体化框架GRAM-RR，以Reward对齐CoT训练监督连续多潜在意图生成并在推理期Fast-Thinking跳过CoT/SID解码直连MIPS检索，同时通过Intent-Conditioned MoE将意图来源状态透传精排；1.19亿搜索日志离线超越TIGER/OneSearch且P99仅41ms（对比SID自回归112.4–145.7ms），京东搜索广告5%流量9天A/B实现广告收入+1.15%、CTR+0.30%、CPC+0.51%（去ICR降为+0.61%）。"
+    },
+    {
+      "title": "RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation",
+      "id_or_url": "arXiv:2612.12107",
+      "url": "https://arxiv.org/abs/2612.12107",
+      "published_date": "2026-12-07",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "Amazon/UIC/Stanford提出RecScale（已开源github.com/KevinC2015/RecScale），以递归参数共享（循环迭代）与深度特异LoRA解耦计算深度与参数规模；在4个Amazon数据集等效16层深度下，HSTU与Mamba-2削减57%–59%以上参数仍可保持NDCG@10仅差0.94%或反超+1.50%（纯共享可降87.5%参数、效果约降3%–4%）。"
+    },
+    {
+      "title": "Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation",
+      "id_or_url": "arXiv:2612.08653",
+      "url": "https://arxiv.org/abs/2612.08653",
+      "published_date": "2026-12-05",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "UBC/HKPolyU/HKUST/HKU等（AAAI 2027录用，已开源github.com/Jinfeng-Xu/BPBC）提出BPBC，以解耦效用头、有界分数预算及验证集选择的频次/间隔门控，严格保持大间隔高置信基础序不变而仅校准Top-K边界不确定候选，解决LLM语义注入伤及已校准头部区间问题，跨GRU4Rec/BERT4Rec/SASRec在Amazon与Yelp上稳定提升。"
+    },
+    {
+      "title": "Truthful in Price, Grounded in Words: Proof-Carrying Context Auctions for LLM Advertising",
+      "id_or_url": "arXiv:2612.12337",
+      "url": "https://arxiv.org/abs/2612.12337",
+      "published_date": "2026-12-08",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "揭示LLM广告中广告主操纵自然语言上下文提示引发的语义出价（semantic bidding）漏洞，提出独立于出价的Parse-Verify-Canonicalize流水线、关键价计费与随机审计机制PCCA，证明标量出价真话性；1,548条LLMAdBench对比测试中仅复制Query即可将TF-IDF/BGE-small胜率推升至95.5%/18.7%，而PCCA预承诺语料核验可从构造上消除措辞套利。"
+    },
+    {
+      "title": "Do Re-ranking Weights Selected on Interaction Logs Respect an Accuracy Budget? Evidence from KuaiRec",
+      "id_or_url": "arXiv:2612.13864",
+      "url": "https://arxiv.org/abs/2612.13864",
+      "published_date": "2026-12-08",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "在近全观测矩阵KuaiRec（1,411用户x3,327视频）跨14个推荐模型评测MMR与校准重排权重调参，发现在稀疏交互日志上依据预设精度损失预算选出的权重在全量反馈下频繁超支（尤以校准重排显著），指出交互日志因选择与时长偏差系统性低估重排精度代价。"
+    },
+    {
+      "title": "When the Best Items Disappear First: Availability Bias in Recommender Systems",
+      "id_or_url": "arXiv:2612.13427",
+      "url": "https://arxiv.org/abs/2612.13427",
+      "published_date": "2026-12-08",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "形式化需求耗尽平台上高质标的率先下线引发的Availability Bias，证明传统全球负采样系统性误罚最优质供给；提出仅对比交互时刻在投可用集合的理论无偏Active-Set Estimator，在教育众筹日志上将Top-10捕获捐款金额占比从19%提升至87%（代理指标不能等同平台广告收入）。"
+    },
+    {
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "id_or_url": "arXiv:2612.14239",
+      "url": "https://arxiv.org/abs/2612.14239",
+      "published_date": "2026-12-09",
+      "read_version": "v1",
+      "covered_date": "2026-12-11",
+      "key_findings": "Apple提出基于Qwen3.5-0.8B的边服务边学习框架Knack，System 1单次前向拉取并重排50候选，后台异步教师仅对分布偏移样本生成伪标签驱动Forward-KL与listwise fetch-head在线蒸馏；19项基准均分0.675超越27B教师（0.664），段落重排（0.572/0.616）比肩Qwen3-Reranker-8B且吞吐达9.1x。"
     }
   ]
 }
