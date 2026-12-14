@@ -1,13 +1,14 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "recent_reports": [
     "reports/2026-11-20.md",
     "reports/2026-11-21.md",
     "reports/2026-11-29.md",
     "reports/2026-12-04.md",
     "reports/2026-12-07.md",
-    "reports/2026-12-11.md"
+    "reports/2026-12-11.md",
+    "reports/2026-12-14.md"
   ],
   "papers": [
     {
@@ -414,6 +415,69 @@
       "read_version": "v1",
       "covered_date": "2026-12-11",
       "key_findings": "Apple提出基于Qwen3.5-0.8B的边服务边学习框架Knack，System 1单次前向拉取并重排50候选，后台异步教师仅对分布偏移样本生成伪标签驱动Forward-KL与listwise fetch-head在线蒸馏；19项基准均分0.675超越27B教师（0.664），段落重排（0.572/0.616）比肩Qwen3-Reranker-8B且吞吐达9.1x。"
+    },
+    {
+      "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
+      "id_or_url": "arXiv:2612.07775",
+      "url": "https://arxiv.org/abs/2612.07775",
+      "published_date": "2026-12-07",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "浙大与阿里发现SID自回归解码超80%错例在首token走偏，提出冻结主干外挂p-aware轻量回溯头与基于马尔可夫链平稳分布的隐式回溯BAD，无缝兼容Beam Search；跨TIGER/LETTER/CRAB在4个公开集均升约4.44%，工业离线Table 6中TIGER Recall@100从41.32%升至41.88%、Recall@200从44.76%升至45.29%，并报告工业线上A/B显著提升。"
+    },
+    {
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "id_or_url": "arXiv:2612.15929",
+      "url": "https://arxiv.org/abs/2612.15929",
+      "published_date": "2026-12-11",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "Meta提出HSRL，将模型容量按语义粒度分层，粗粒度层共享计算建立稳健基线，细粒度层施加有界显式正则化残差精修；在Meta工业广告与推荐检索和精排双阶段离线回放与线上A/B测试中均取得显著提升并改善稀疏长尾、GPU成本与增量更新可预测性。"
+    },
+    {
+      "title": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling",
+      "id_or_url": "arXiv:2612.15876",
+      "url": "https://arxiv.org/abs/2612.15876",
+      "published_date": "2026-12-09",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "Meta（KDD '26 AdKDD Workshop录用）提出抗噪持续CVR训练框架RoLGaL，以标签扩散+时间护栏纠偏仅监督辅助头、保护主头校准度且推理期丢弃实现零延迟增量；Criteo Attribution AUC +0.25%、LogLoss -0.55%，12天全球生产A/B（Table 5）主要收入相关指标+0.23%±0.18%（p<0.05），已部署10+生产CVR模型。"
+    },
+    {
+      "title": "Coordinated Bidding Mechanism for Value Maximizers with Budget and ROI Constraints in Second Price Auctions",
+      "id_or_url": "arXiv:2612.12716",
+      "url": "https://arxiv.org/abs/2612.12716",
+      "published_date": "2026-12-08",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "人大与字节跳动针对同自动出价器旗下多买家在二价拍卖中的内部竞价踩踏问题，提出出价轮换+Shapley节余分配+延迟信用账户+信用融合在线Pacing；仿真提升买家均值+7.611%，某大型广告平台17天线上A/B提升广告主价值+2.2%（买方代理指标不能等同平台广告收入）。"
+    },
+    {
+      "title": "More Than a Match: State-Informed Attention for Unified Ranking",
+      "id_or_url": "arXiv:2612.10205",
+      "url": "https://arxiv.org/abs/2612.10205",
+      "published_date": "2026-12-08",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "港科大（广）与腾讯针对统一精排注意力将内容匹配与预测有用性混于单一分数的问题，提出即插即用RISE模块，以幅值调制AM与相位对齐PA注入有符号Query特异分数修正同时保留原生聚合逻辑，跨HiFormer/HyFormer/RankMixer/Zenith/OneTrans一致提升AUC。"
+    },
+    {
+      "title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing",
+      "id_or_url": "arXiv:2612.11029",
+      "url": "https://arxiv.org/abs/2612.11029",
+      "published_date": "2026-12-07",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "提出开源递归自改进序列推荐框架DRAFT（github.com/gangyj071/DRAFT），以真实经验份额超频惩罚抑制合成序列流行度集中，并用Rademacher采样保真校验替代全库打分；Amazon Reviews 2023跨SASRec/CL4SRec/HSTU相对RSIR提升NDCG@20最高+4.3%并提速最高7.8x。"
+    },
+    {
+      "title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation",
+      "id_or_url": "arXiv:2612.14249",
+      "url": "https://arxiv.org/abs/2612.14249",
+      "published_date": "2026-12-09",
+      "read_version": "v1",
+      "covered_date": "2026-12-14",
+      "key_findings": "AAAI 2027录用工作，从POS、句法与StyleDistance风格嵌入审计标题生成式LLM推荐器，在3个Amazon电商域发现Rank 1最剧烈且贯穿各排位的持久标题风格曝光偏移，且无法由流行度或真实下一跳风格分布完全解释。"
     }
   ]
 }
