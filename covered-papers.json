@@ -9,6 +9,8 @@
     "reports/2026-12-07.md",
     "reports/2026-12-11.md",
     "reports/2026-12-14.md",
+    "reports/2026-12-18.md",
+    "reports/2026-12-25.md",
     "reports/2026-12-30.md"
   ],
   "papers": [
@@ -524,6 +526,132 @@
       "read_version": "v1",
       "covered_date": "2026-12-30",
       "key_findings": "WSDM '27录用短文，在TREC DL深度池评测16个开源LLM embedder与reranker低比特量化，揭示常用Q4_K_M可致Qwen3-Reranker nDCG@10掉点0.013；imatrix零推理开销修复可挽回Q3_K_M最高90%损失（加LoRA后12/16模型稳于Q3_K_M，显存中位省66%），且量化前后Top-10重叠度可免标注预警量化失败（AUC 0.93–0.96）。"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "id_or_url": "arXiv:2612.29693",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "published_date": "2026-12-17",
+      "read_version": "v1",
+      "covered_date": "2026-12-18",
+      "key_findings": "提出CRISP，将输入历史连续向量建模（L_in=1）与目标层次SID自回归解码（L_out=L）解耦，结合Span-Isolated Attention与1M参数层次历史指针（HHP）保留免ANN检索与上下文复制能力；RecIF-Bench平均Recall@32 +33.8%且推理加速>4x，Amazon较OneRec HR@10 +9.6%。"
+    },
+    {
+      "title": "N-best Verifier for Semantic-ID Generative Retrieval",
+      "id_or_url": "arXiv:2612.27573",
+      "url": "https://arxiv.org/abs/2612.27573",
+      "published_date": "2026-12-13",
+      "read_version": "v2 (2026-12-18)",
+      "covered_date": "2026-12-18",
+      "key_findings": "刻画NTP训练与有限Beam/SID倒排落盘的目标失配，在冻结生成器真实N-best池上训练仅0.06%–0.19%参数（3.23–4.82M）的残差校验器NBV；OpenOneRec 15.88M词表Beam-512上Short Video Recall@32 +13.7%–14.6%，Ads Rec较NLL+3.740–4.563 Recall点并显著优于已发表Beam-32基线，YaMBDa-5B R@100 +7.35%/+9.39%。"
+    },
+    {
+      "title": "RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving",
+      "id_or_url": "arXiv:2612.26106",
+      "url": "https://arxiv.org/abs/2612.26106",
+      "published_date": "2026-12-16",
+      "read_version": "v1",
+      "covered_date": "2026-12-18",
+      "key_findings": "微信视频号广告团队提出DASE（域内隔离、候选无关共享）+TASE（候选感知更新紧凑Seq Memory Tokens）+SeqDecoder精排架构，配Ragged算子、Masked FlashAttention-4、Agentic算子融合与Indexed Value Broadcast（H2D降>75%）；11.5B教师蒸馏至3.5BA1.9B（12K序列）全量部署pCVR，依次带来+2.16%与+3.12% GMV提升（GMV不等同平台广告收入）。"
+    },
+    {
+      "title": "Advancing Auto-bidding with Theory-Empowered LLMs",
+      "id_or_url": "arXiv:2612.29837",
+      "url": "https://arxiv.org/abs/2612.29837",
+      "published_date": "2026-12-18",
+      "read_version": "v1",
+      "covered_date": "2026-12-18",
+      "key_findings": "提出LLM4Bid，以出价理论指导+3步短期记忆+经验倍率参考区间驱动通用LLM直接输出有界出价倍率调整；AuctionNet-online稠密/稀疏较最强基线+19.1%/+4.6%，淘宝14天线上A/B报告GMV +14.92%、成交单量+7.17%、ROI +5.75%（广告主侧代理指标，不等同平台广告收入）。"
+    },
+    {
+      "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
+      "id_or_url": "arXiv:2612.25623",
+      "url": "https://arxiv.org/abs/2612.25623",
+      "published_date": "2026-12-15",
+      "read_version": "v1",
+      "covered_date": "2026-12-18",
+      "key_findings": "提出可轻量插入各排序阶段的请求级自回归Slate构建框架GCR，显式建模类目冗余、互补与位置依赖，通过服务优化将自回归解码吞吐提升约10x，在大型短视频平台线上A/B与公开基准均报告显著增益。"
+    },
+    {
+      "title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer",
+      "id_or_url": "arXiv:2612.29601",
+      "url": "https://arxiv.org/abs/2612.29601",
+      "published_date": "2026-12-17",
+      "read_version": "v1",
+      "covered_date": "2026-12-18",
+      "key_findings": "提出三阶段渐进迁移框架DEGET（已声明开源），先用全库稠密匹配训练编码器与投影器，再冻结编码器训练解码器以SID生成表达DR偏好，最后联合微调内化，在真实数据集与既有GR基线上均报告一致提升。"
+    },
+    {
+      "title": "Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals",
+      "id_or_url": "arXiv:2612.27569",
+      "url": "https://arxiv.org/abs/2612.27569",
+      "published_date": "2026-12-14",
+      "read_version": "v1",
+      "covered_date": "2026-12-18",
+      "key_findings": "针对RQ-VAE直接碰撞分离（DSCS）损伤重构的问题，提出每层码本按自身残差梯度联动更新的SAQR并配合低强度DSCS，在5个公开数据集（4类检索任务）上将严格检索Recall@10相对原始RQ-VAE平均提升20%。"
+    },
+    {
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "id_or_url": "arXiv:2612.35210",
+      "url": "https://arxiv.org/abs/2612.35210",
+      "published_date": "2026-12-21",
+      "read_version": "v1 (KDD 2027)",
+      "covered_date": "2026-12-25",
+      "key_findings": "快手等（KDD 2027录用，声明开源）提出S2T-PO，用保守页面Critic集成与逐token揭示的路径信用传输将整页长期收益拆解至SID每位token且线上零Critic开销；快手7天A/B中小游戏/小说广告Advertiser Value +2.56%/+9.36%（广告主价值不等同平台广告收入），已全量部署日均3亿+广告召回。"
+    },
+    {
+      "title": "Beyond the Click Path: Cross-Entry Order Supervision for Conversion Rate Prediction",
+      "id_or_url": "arXiv:2612.33820",
+      "url": "https://arxiv.org/abs/2612.33820",
+      "published_date": "2026-12-21",
+      "read_version": "v1 (WSDM '27)",
+      "covered_date": "2026-12-25",
+      "key_findings": "WSDM '27录用短文提出CEOS，训练期在共享主干挂接未点击曝光辅助头+分解一致性损失利用跨入口订单正监督、线上推理丢弃辅助头零改动；离线HoME pCVR AUC 0.7812→0.7874、|PCOC-1| 2.43%→1.48%，三业务线一周A/B平台收入+2.3%–4.1%、归因GMV +3.8%–6.6%。"
+    },
+    {
+      "title": "Preference Optimization for LLM-Native Music Recommendation",
+      "id_or_url": "arXiv:2612.34227",
+      "url": "https://arxiv.org/abs/2612.34227",
+      "published_date": "2026-12-21",
+      "read_version": "v1",
+      "covered_date": "2026-12-25",
+      "key_findings": "数亿MAU工业平台基于Llama-3.2-3B+SID横向对比DPO/GRPO/SDPO：稀疏奖励与低熵SFT锚点下仅DPO稳定超越SFT且训练算力低7–16x（线上1个月A/B创作量+0.2%–0.6%，代理指标不等同广告收入）；GRPO即使K=32仍有52.8%组方差为零导致梯度枯竭。"
+    },
+    {
+      "title": "Exploiting Complementary Item Information for Generative Recommendation",
+      "id_or_url": "arXiv:2612.35385",
+      "url": "https://arxiv.org/abs/2612.35385",
+      "published_date": "2026-12-21",
+      "read_version": "v1",
+      "covered_date": "2026-12-25",
+      "key_findings": "提出多视角SID生成与重排框架CVGR^2（声明开源）及Learn-Before-Fuse（LBF）先分后合训练策略，防止易利用信号垄断多视角联合训练，在10个公开数据集上相对最强基线平均Recall@10 +23.06%。"
+    },
+    {
+      "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+      "id_or_url": "arXiv:2612.34300",
+      "url": "https://arxiv.org/abs/2612.34300",
+      "published_date": "2026-12-21",
+      "read_version": "v3 (2026-12-24)",
+      "covered_date": "2026-12-25",
+      "key_findings": "快手提出nUniMixer/nUniMixer-Seq/UI-nUniMixer-Seq单模块联合缩放特征交叉与序列建模，用户侧共享使线上单机QPS +45%；快手广告投放不加GPU下累计活跃天数+4.775%，推送场景DAU +0.063%（留存代理指标，不等同平台广告收入）。"
+    },
+    {
+      "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+      "id_or_url": "arXiv:2612.34367",
+      "url": "https://arxiv.org/abs/2612.34367",
+      "published_date": "2026-12-21",
+      "read_version": "v1 (ICLR 2027)",
+      "covered_date": "2026-12-25",
+      "key_findings": "ICLR 2027录用，针对推理型GR序列级RL对层次SID归因冲突的问题，基于受限Beam Search反馈提出推理轨迹与SID目标路径双粒度信用分配及Target-Path Recovery，在3个Amazon数据集均获最优NDCG@10。"
+    },
+    {
+      "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives",
+      "id_or_url": "arXiv:2612.31943",
+      "url": "https://arxiv.org/abs/2612.31943",
+      "published_date": "2026-12-19",
+      "read_version": "v1",
+      "covered_date": "2026-12-25",
+      "key_findings": "提出Pool-and-Resample训练与rank-band重要性重采样，在OTTO（186万品）与MegaMarket（166万品）上较调优gBCE分别提升Recall@20 +18%/+32%，较全量Softmax以不到1/4训练时间提升Recall@20 +4%–5%且跨学习率稳定。"
     }
   ]
 }
