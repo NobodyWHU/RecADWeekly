@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-30",
   "recent_reports": [
     "reports/2026-11-20.md",
     "reports/2026-11-21.md",
@@ -8,7 +8,8 @@
     "reports/2026-12-04.md",
     "reports/2026-12-07.md",
     "reports/2026-12-11.md",
-    "reports/2026-12-14.md"
+    "reports/2026-12-14.md",
+    "reports/2026-12-30.md"
   ],
   "papers": [
     {
@@ -478,6 +479,51 @@
       "read_version": "v1",
       "covered_date": "2026-12-14",
       "key_findings": "AAAI 2027录用工作，从POS、句法与StyleDistance风格嵌入审计标题生成式LLM推荐器，在3个Amazon电商域发现Rank 1最剧烈且贯穿各排位的持久标题风格曝光偏移，且无法由流行度或真实下一跳风格分布完全解释。"
+    },
+    {
+      "title": "RSE: Reasoning-Snapshot Multi-Embedding for E-Commerce Ad Video Representation",
+      "id_or_url": "arXiv:2612.39830",
+      "url": "https://arxiv.org/abs/2612.39830",
+      "published_date": "2026-12-25",
+      "read_version": "v1",
+      "covered_date": "2026-12-30",
+      "key_findings": "浙大与阿里妈妈构建EAV-Bench并提出RSE，在广告视频层级推理链各阶段边界抽取快照嵌入直接施加检索监督，再经指令路由聚合与检索奖励对齐并支持Matryoshka截断；EAV-Bench相对Qwen3-VL-Embedding-8B均值R@1 +45.6%，阿里短视频广告工业部署报告搜标HitRate@5 +4.6%、新增标签点击+14.3%（检索与点击代理指标不等同平台广告收入）。"
+    },
+    {
+      "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
+      "id_or_url": "arXiv:2612.41137",
+      "url": "https://arxiv.org/abs/2612.41137",
+      "published_date": "2026-12-24",
+      "read_version": "v1",
+      "covered_date": "2026-12-30",
+      "key_findings": "华东师大等提出解耦token选择与排序的LARS-NTB，以单共享码本Lasso稀疏线性组合消除多层独立码本冗余与跨位不可复用，并用NTB近并列分支均衡重排打散高频品前缀拥挤；3个公开基准自回归NDCG@10提升5.08%–7.91%，并行推荐均获最高均值NDCG@10。"
+    },
+    {
+      "title": "Generalizable Generative Recommendation with Relationship-Aware Code Indices",
+      "id_or_url": "arXiv:2612.40566",
+      "url": "https://arxiv.org/abs/2612.40566",
+      "published_date": "2026-12-24",
+      "read_version": "v1",
+      "covered_date": "2026-12-30",
+      "key_findings": "莱顿大学与NUS提出GenGR，以几何引导重索引使码索引差值近似嵌入距离，结合训练期邻域软监督与Beam展开前不确定度自适应邻域概率重分布，在3个公开基准一致提升排序效果并在未见商品转移上获得稳定泛化增益。"
+    },
+    {
+      "title": "Scale-aware Identifiers for Generative Recommendation",
+      "id_or_url": "arXiv:2612.36146",
+      "url": "https://arxiv.org/abs/2612.36146",
+      "published_date": "2026-12-23",
+      "read_version": "v1",
+      "covered_date": "2026-12-30",
+      "key_findings": "UB与Amazon提出尺度感知残差量化SRQ与标识符SIGER，显式引入投影幅度实现正交最小范数残差并将幅度离散为分位数token与码字组成2L长序列；128分桶下SID碰撞率由5.26%降至0.04%，两阶段GR最高提升Recall@5 +9.6%、NDCG@5 +9.9%（需注意序列翻倍对自回归延迟的代价）。"
+    },
+    {
+      "title": "Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits",
+      "id_or_url": "arXiv:2612.39298",
+      "url": "https://arxiv.org/abs/2612.39298",
+      "published_date": "2026-12-23",
+      "read_version": "v1",
+      "covered_date": "2026-12-30",
+      "key_findings": "WSDM '27录用短文，在TREC DL深度池评测16个开源LLM embedder与reranker低比特量化，揭示常用Q4_K_M可致Qwen3-Reranker nDCG@10掉点0.013；imatrix零推理开销修复可挽回Q3_K_M最高90%损失（加LoRA后12/16模型稳于Q3_K_M，显存中位省66%），且量化前后Top-10重叠度可免标注预警量化失败（AUC 0.93–0.96）。"
     }
   ]
 }
